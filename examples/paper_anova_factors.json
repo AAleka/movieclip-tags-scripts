@@ -1,0 +1,82 @@
+{
+ "mm_add_pw5": {
+  "fusion": "add",
+  "loss": "pw5"
+ },
+ "mm_add_pw10": {
+  "fusion": "add",
+  "loss": "pw10"
+ },
+ "mm_add_pw20": {
+  "fusion": "add",
+  "loss": "pw20"
+ },
+ "mm_add_focal": {
+  "fusion": "add",
+  "loss": "focal"
+ },
+ "mm_concat_pw5": {
+  "fusion": "concat",
+  "loss": "pw5"
+ },
+ "mm_concat_pw10": {
+  "fusion": "concat",
+  "loss": "pw10"
+ },
+ "mm_concat_pw20": {
+  "fusion": "concat",
+  "loss": "pw20"
+ },
+ "mm_concat_focal": {
+  "fusion": "concat",
+  "loss": "focal"
+ },
+ "mm_film_pw5": {
+  "fusion": "film",
+  "loss": "pw5"
+ },
+ "mm_film_pw10": {
+  "fusion": "film",
+  "loss": "pw10"
+ },
+ "mm_film_pw20": {
+  "fusion": "film",
+  "loss": "pw20"
+ },
+ "mm_film_focal": {
+  "fusion": "film",
+  "loss": "focal"
+ },
+ "mm_cross_attn_pw5": {
+  "fusion": "cross_attn",
+  "loss": "pw5"
+ },
+ "mm_cross_attn_pw10": {
+  "fusion": "cross_attn",
+  "loss": "pw10"
+ },
+ "mm_cross_attn_pw20": {
+  "fusion": "cross_attn",
+  "loss": "pw20"
+ },
+ "mm_cross_attn_focal": {
+  "fusion": "cross_attn",
+  "loss": "focal"
+ },
+ "mm_gmu_pw5": {
+  "fusion": "gmu",
+  "loss": "pw5"
+ },
+ "mm_gmu_pw10": {
+  "fusion": "gmu",
+  "loss": "pw10"
+ },
+ "mm_gmu_pw20": {
+  "fusion": "gmu",
+  "loss": "pw20"
+ },
+ "mm_gmu_focal": {
+  "fusion": "gmu",
+  "loss": "focal"
+ }
+}
